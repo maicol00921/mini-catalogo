@@ -1,0 +1,10 @@
+<div class="container">
+<h1>Mini Catalogo de productos</h1> <app-product-form 
+(prodCreado)="addProduct($event)">
+</app-product-form>
+<hr>
+<app-product-list
+[productos]="productList" 
+(Borrarprod)="deleteProduct($event)">
+</app-product-list>
+</div>

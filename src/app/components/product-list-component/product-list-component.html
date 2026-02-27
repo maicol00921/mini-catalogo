@@ -1,0 +1,7 @@
+<div class="lista">
+<div *ngFor="let p of productos" class="prodTarjeta">
+    <h4>{{p.name}}</h4>
+    <p>Precio: {{p.price}}</p>
+    <button (click)="onDelete(p.id)">Eliminar</button>
+</div>
+</div>
